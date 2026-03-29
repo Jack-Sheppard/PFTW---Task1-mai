@@ -1,0 +1,12 @@
+2026-03-29 14:28:21,926 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 14:28:21,926 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 14:28:21,933 INFO  * Restarting with stat
+2026-03-29 14:28:22,251 WARNING  * Debugger is active!
+2026-03-29 14:28:22,254 INFO  * Debugger PIN: 552-447-640
+2026-03-29 14:28:33,975 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 14:28:33,975 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 14:28:33,977 INFO  * Restarting with stat
+2026-03-29 14:28:34,321 WARNING  * Debugger is active!
+2026-03-29 14:28:34,324 INFO  * Debugger PIN: 552-447-640
