@@ -134,3 +134,276 @@
 2026-03-29 15:11:19,115 INFO 127.0.0.1 - - [29/Mar/2026 15:11:19] "GET /Register HTTP/1.1" 200 -
 2026-03-29 15:11:19,428 INFO ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
 2026-03-29 15:11:19,428 INFO 127.0.0.1 - - [29/Mar/2026 15:11:19] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-03-29 18:40:22,319 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 18:40:22,319 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 18:40:22,321 INFO  * Restarting with stat
+2026-03-29 18:40:22,611 WARNING  * Debugger is active!
+2026-03-29 18:40:22,613 INFO  * Debugger PIN: 552-447-640
+2026-03-29 18:40:25,598 INFO 127.0.0.1 - - [29/Mar/2026 18:40:25] "[33mGET / HTTP/1.1[0m" 404 -
+2026-03-29 18:40:25,696 INFO 127.0.0.1 - - [29/Mar/2026 18:40:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-29 18:40:27,660 INFO 127.0.0.1 - - [29/Mar/2026 18:40:27] "GET /home HTTP/1.1" 200 -
+2026-03-29 18:40:27,718 INFO 127.0.0.1 - - [29/Mar/2026 18:40:27] "GET /static/style.css HTTP/1.1" 200 -
+2026-03-29 18:40:29,407 INFO 127.0.0.1 - - [29/Mar/2026 18:40:29] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:40:29,428 INFO 127.0.0.1 - - [29/Mar/2026 18:40:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:40:32,589 INFO 127.0.0.1 - - [29/Mar/2026 18:40:32] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:40:32,609 INFO 127.0.0.1 - - [29/Mar/2026 18:40:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:40:33,401 INFO 127.0.0.1 - - [29/Mar/2026 18:40:33] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:40:33,421 INFO 127.0.0.1 - - [29/Mar/2026 18:40:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:40:33,948 INFO 127.0.0.1 - - [29/Mar/2026 18:40:33] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:40:33,970 INFO 127.0.0.1 - - [29/Mar/2026 18:40:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:40:34,309 INFO 127.0.0.1 - - [29/Mar/2026 18:40:34] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:40:34,329 INFO 127.0.0.1 - - [29/Mar/2026 18:40:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:40:34,788 INFO 127.0.0.1 - - [29/Mar/2026 18:40:34] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:40:34,807 INFO 127.0.0.1 - - [29/Mar/2026 18:40:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:40:35,095 INFO 127.0.0.1 - - [29/Mar/2026 18:40:35] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:40:35,116 INFO 127.0.0.1 - - [29/Mar/2026 18:40:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:42:19,498 INFO 127.0.0.1 - - [29/Mar/2026 18:42:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:43:17,838 INFO 127.0.0.1 - - [29/Mar/2026 18:43:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:43:18,442 INFO 127.0.0.1 - - [29/Mar/2026 18:43:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:43:18,711 INFO 127.0.0.1 - - [29/Mar/2026 18:43:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:43:19,059 INFO 127.0.0.1 - - [29/Mar/2026 18:43:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:43:29,267 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 18:43:29,268 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 18:43:29,269 INFO  * Restarting with stat
+2026-03-29 18:43:29,564 WARNING  * Debugger is active!
+2026-03-29 18:43:29,566 INFO  * Debugger PIN: 552-447-640
+2026-03-29 18:43:31,007 INFO 127.0.0.1 - - [29/Mar/2026 18:43:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:45:53,025 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 18:45:53,025 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 18:45:53,026 INFO  * Restarting with stat
+2026-03-29 18:45:53,302 WARNING  * Debugger is active!
+2026-03-29 18:45:53,304 INFO  * Debugger PIN: 552-447-640
+2026-03-29 18:45:55,391 INFO 127.0.0.1 - - [29/Mar/2026 18:45:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:45:56,108 INFO 127.0.0.1 - - [29/Mar/2026 18:45:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:45:56,269 INFO 127.0.0.1 - - [29/Mar/2026 18:45:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:45:56,403 INFO 127.0.0.1 - - [29/Mar/2026 18:45:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:45:58,448 INFO 127.0.0.1 - - [29/Mar/2026 18:45:58] "[33mGET / HTTP/1.1[0m" 404 -
+2026-03-29 18:46:00,213 INFO 127.0.0.1 - - [29/Mar/2026 18:46:00] "GET /home HTTP/1.1" 200 -
+2026-03-29 18:46:00,221 INFO 127.0.0.1 - - [29/Mar/2026 18:46:00] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:46:02,043 INFO 127.0.0.1 - - [29/Mar/2026 18:46:02] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:46:02,065 INFO 127.0.0.1 - - [29/Mar/2026 18:46:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:46:02,722 INFO 127.0.0.1 - - [29/Mar/2026 18:46:02] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:46:02,742 INFO 127.0.0.1 - - [29/Mar/2026 18:46:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:46:04,859 INFO 127.0.0.1 - - [29/Mar/2026 18:46:04] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:46:04,877 INFO 127.0.0.1 - - [29/Mar/2026 18:46:04] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:46:05,312 INFO 127.0.0.1 - - [29/Mar/2026 18:46:05] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:46:05,331 INFO 127.0.0.1 - - [29/Mar/2026 18:46:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:46:21,940 INFO 127.0.0.1 - - [29/Mar/2026 18:46:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:47:57,120 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 18:47:57,121 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 18:47:57,121 INFO  * Restarting with stat
+2026-03-29 18:47:57,417 WARNING  * Debugger is active!
+2026-03-29 18:47:57,419 INFO  * Debugger PIN: 552-447-640
+2026-03-29 18:48:14,472 INFO 127.0.0.1 - - [29/Mar/2026 18:48:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:48:15,071 INFO 127.0.0.1 - - [29/Mar/2026 18:48:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:48:24,112 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 18:48:24,112 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 18:48:24,113 INFO  * Restarting with stat
+2026-03-29 18:48:24,443 WARNING  * Debugger is active!
+2026-03-29 18:48:24,447 INFO  * Debugger PIN: 552-447-640
+2026-03-29 18:48:26,087 INFO 127.0.0.1 - - [29/Mar/2026 18:48:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:48:26,454 INFO 127.0.0.1 - - [29/Mar/2026 18:48:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:48:26,594 INFO 127.0.0.1 - - [29/Mar/2026 18:48:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:48:26,716 INFO 127.0.0.1 - - [29/Mar/2026 18:48:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:48:26,844 INFO 127.0.0.1 - - [29/Mar/2026 18:48:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:48:26,983 INFO 127.0.0.1 - - [29/Mar/2026 18:48:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:48:27,125 INFO 127.0.0.1 - - [29/Mar/2026 18:48:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:11,095 INFO 127.0.0.1 - - [29/Mar/2026 18:50:11] "GET /static/style.css HTTP/1.1" 200 -
+2026-03-29 18:50:11,969 INFO 127.0.0.1 - - [29/Mar/2026 18:50:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:18,646 INFO 127.0.0.1 - - [29/Mar/2026 18:50:18] "GET /home HTTP/1.1" 200 -
+2026-03-29 18:50:18,654 INFO 127.0.0.1 - - [29/Mar/2026 18:50:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:22,534 INFO 127.0.0.1 - - [29/Mar/2026 18:50:22] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:50:22,552 INFO 127.0.0.1 - - [29/Mar/2026 18:50:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:25,762 INFO 127.0.0.1 - - [29/Mar/2026 18:50:25] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:50:25,782 INFO 127.0.0.1 - - [29/Mar/2026 18:50:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:26,846 INFO 127.0.0.1 - - [29/Mar/2026 18:50:26] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:50:26,865 INFO 127.0.0.1 - - [29/Mar/2026 18:50:26] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:29,508 INFO 127.0.0.1 - - [29/Mar/2026 18:50:29] "POST /login HTTP/1.1" 200 -
+2026-03-29 18:50:29,521 INFO 127.0.0.1 - - [29/Mar/2026 18:50:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:32,631 INFO 127.0.0.1 - - [29/Mar/2026 18:50:32] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:50:32,644 INFO 127.0.0.1 - - [29/Mar/2026 18:50:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:35,589 INFO New user registered: A
+2026-03-29 18:50:35,591 INFO 127.0.0.1 - - [29/Mar/2026 18:50:35] "POST /Register HTTP/1.1" 200 -
+2026-03-29 18:50:35,602 INFO 127.0.0.1 - - [29/Mar/2026 18:50:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:36,989 INFO 127.0.0.1 - - [29/Mar/2026 18:50:36] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:50:37,003 INFO 127.0.0.1 - - [29/Mar/2026 18:50:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:50:38,662 INFO 127.0.0.1 - - [29/Mar/2026 18:50:38] "POST /login HTTP/1.1" 200 -
+2026-03-29 18:50:38,675 INFO 127.0.0.1 - - [29/Mar/2026 18:50:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:55:37,641 INFO 127.0.0.1 - - [29/Mar/2026 18:55:37] "POST /login HTTP/1.1" 200 -
+2026-03-29 18:55:37,653 INFO 127.0.0.1 - - [29/Mar/2026 18:55:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:55:38,817 INFO 127.0.0.1 - - [29/Mar/2026 18:55:38] "POST /login HTTP/1.1" 200 -
+2026-03-29 18:55:38,829 INFO 127.0.0.1 - - [29/Mar/2026 18:55:38] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:55:42,261 INFO 127.0.0.1 - - [29/Mar/2026 18:55:42] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:55:43,653 INFO 127.0.0.1 - - [29/Mar/2026 18:55:43] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:55:46,508 INFO 127.0.0.1 - - [29/Mar/2026 18:55:46] "POST /login HTTP/1.1" 200 -
+2026-03-29 18:55:46,521 INFO 127.0.0.1 - - [29/Mar/2026 18:55:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:55:47,683 INFO 127.0.0.1 - - [29/Mar/2026 18:55:47] "POST /login HTTP/1.1" 200 -
+2026-03-29 18:55:47,696 INFO 127.0.0.1 - - [29/Mar/2026 18:55:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:55:51,398 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 18:55:51,398 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 18:55:51,399 INFO  * Restarting with stat
+2026-03-29 18:55:51,719 WARNING  * Debugger is active!
+2026-03-29 18:55:51,722 INFO  * Debugger PIN: 552-447-640
+2026-03-29 18:55:52,360 INFO 127.0.0.1 - - [29/Mar/2026 18:55:52] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:55:52,420 INFO 127.0.0.1 - - [29/Mar/2026 18:55:52] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:55:57,059 INFO 127.0.0.1 - - [29/Mar/2026 18:55:57] "POST /Register HTTP/1.1" 200 -
+2026-03-29 18:55:57,071 INFO 127.0.0.1 - - [29/Mar/2026 18:55:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:05,454 INFO New user registered: Jack
+2026-03-29 18:56:05,456 INFO 127.0.0.1 - - [29/Mar/2026 18:56:05] "POST /Register HTTP/1.1" 200 -
+2026-03-29 18:56:05,470 INFO 127.0.0.1 - - [29/Mar/2026 18:56:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:06,510 INFO 127.0.0.1 - - [29/Mar/2026 18:56:06] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:56:06,525 INFO 127.0.0.1 - - [29/Mar/2026 18:56:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:07,946 WARNING Failed login attempt: a
+2026-03-29 18:56:07,947 INFO 127.0.0.1 - - [29/Mar/2026 18:56:07] "POST /login HTTP/1.1" 200 -
+2026-03-29 18:56:07,961 INFO 127.0.0.1 - - [29/Mar/2026 18:56:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:12,681 INFO Successful login: Jack
+2026-03-29 18:56:12,684 INFO 127.0.0.1 - - [29/Mar/2026 18:56:12] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-29 18:56:12,692 INFO 127.0.0.1 - - [29/Mar/2026 18:56:12] "GET /dashboard HTTP/1.1" 200 -
+2026-03-29 18:56:12,707 INFO 127.0.0.1 - - [29/Mar/2026 18:56:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:16,197 INFO 127.0.0.1 - - [29/Mar/2026 18:56:16] "GET /orders HTTP/1.1" 200 -
+2026-03-29 18:56:16,214 INFO 127.0.0.1 - - [29/Mar/2026 18:56:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:17,812 INFO 127.0.0.1 - - [29/Mar/2026 18:56:17] "GET /dashboard HTTP/1.1" 200 -
+2026-03-29 18:56:17,831 INFO 127.0.0.1 - - [29/Mar/2026 18:56:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:18,667 INFO 127.0.0.1 - - [29/Mar/2026 18:56:18] "GET /shop HTTP/1.1" 200 -
+2026-03-29 18:56:18,683 INFO 127.0.0.1 - - [29/Mar/2026 18:56:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:19,526 INFO 127.0.0.1 - - [29/Mar/2026 18:56:19] "GET /dashboard HTTP/1.1" 200 -
+2026-03-29 18:56:19,545 INFO 127.0.0.1 - - [29/Mar/2026 18:56:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:20,195 INFO 127.0.0.1 - - [29/Mar/2026 18:56:20] "GET /profile HTTP/1.1" 200 -
+2026-03-29 18:56:20,213 INFO 127.0.0.1 - - [29/Mar/2026 18:56:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:44,785 INFO 127.0.0.1 - - [29/Mar/2026 18:56:44] "GET /profile HTTP/1.1" 200 -
+2026-03-29 18:56:44,800 INFO 127.0.0.1 - - [29/Mar/2026 18:56:44] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:45,675 INFO 127.0.0.1 - - [29/Mar/2026 18:56:45] "GET /profile HTTP/1.1" 200 -
+2026-03-29 18:56:45,690 INFO 127.0.0.1 - - [29/Mar/2026 18:56:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:56:45,822 INFO 127.0.0.1 - - [29/Mar/2026 18:56:45] "GET /profile HTTP/1.1" 200 -
+2026-03-29 18:56:45,834 INFO 127.0.0.1 - - [29/Mar/2026 18:56:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:03,620 INFO 127.0.0.1 - - [29/Mar/2026 18:58:03] "GET /profile HTTP/1.1" 200 -
+2026-03-29 18:58:03,644 INFO 127.0.0.1 - - [29/Mar/2026 18:58:03] "GET /static/style.css HTTP/1.1" 200 -
+2026-03-29 18:58:05,986 INFO 127.0.0.1 - - [29/Mar/2026 18:58:05] "GET /dashboard HTTP/1.1" 200 -
+2026-03-29 18:58:06,004 INFO 127.0.0.1 - - [29/Mar/2026 18:58:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:10,341 INFO 127.0.0.1 - - [29/Mar/2026 18:58:10] "GET /shop HTTP/1.1" 200 -
+2026-03-29 18:58:10,359 INFO 127.0.0.1 - - [29/Mar/2026 18:58:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:11,339 INFO 127.0.0.1 - - [29/Mar/2026 18:58:11] "GET /dashboard HTTP/1.1" 200 -
+2026-03-29 18:58:11,356 INFO 127.0.0.1 - - [29/Mar/2026 18:58:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:11,989 INFO User logged out: None
+2026-03-29 18:58:11,991 INFO 127.0.0.1 - - [29/Mar/2026 18:58:11] "GET /logout HTTP/1.1" 200 -
+2026-03-29 18:58:12,010 INFO 127.0.0.1 - - [29/Mar/2026 18:58:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:13,625 INFO 127.0.0.1 - - [29/Mar/2026 18:58:13] "GET /home HTTP/1.1" 200 -
+2026-03-29 18:58:13,645 INFO 127.0.0.1 - - [29/Mar/2026 18:58:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:14,343 INFO 127.0.0.1 - - [29/Mar/2026 18:58:14] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:58:14,361 INFO 127.0.0.1 - - [29/Mar/2026 18:58:14] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:16,320 INFO 127.0.0.1 - - [29/Mar/2026 18:58:16] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:58:16,340 INFO 127.0.0.1 - - [29/Mar/2026 18:58:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:17,553 INFO 127.0.0.1 - - [29/Mar/2026 18:58:17] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:58:17,572 INFO 127.0.0.1 - - [29/Mar/2026 18:58:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:18,997 INFO 127.0.0.1 - - [29/Mar/2026 18:58:18] "GET /Register HTTP/1.1" 200 -
+2026-03-29 18:58:19,018 INFO 127.0.0.1 - - [29/Mar/2026 18:58:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:20,952 INFO 127.0.0.1 - - [29/Mar/2026 18:58:20] "GET /login HTTP/1.1" 200 -
+2026-03-29 18:58:20,984 INFO 127.0.0.1 - - [29/Mar/2026 18:58:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:24,379 WARNING Failed login attempt: a
+2026-03-29 18:58:24,380 INFO 127.0.0.1 - - [29/Mar/2026 18:58:24] "POST /login HTTP/1.1" 200 -
+2026-03-29 18:58:24,394 INFO 127.0.0.1 - - [29/Mar/2026 18:58:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:32,307 INFO Successful login: Jack
+2026-03-29 18:58:32,307 INFO 127.0.0.1 - - [29/Mar/2026 18:58:32] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-03-29 18:58:32,312 INFO 127.0.0.1 - - [29/Mar/2026 18:58:32] "GET /dashboard HTTP/1.1" 200 -
+2026-03-29 18:58:32,326 INFO 127.0.0.1 - - [29/Mar/2026 18:58:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:34,104 INFO User logged out: None
+2026-03-29 18:58:34,105 INFO 127.0.0.1 - - [29/Mar/2026 18:58:34] "GET /logout HTTP/1.1" 200 -
+2026-03-29 18:58:34,126 INFO 127.0.0.1 - - [29/Mar/2026 18:58:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 18:58:36,510 INFO 127.0.0.1 - - [29/Mar/2026 18:58:36] "GET /home HTTP/1.1" 200 -
+2026-03-29 18:58:36,533 INFO 127.0.0.1 - - [29/Mar/2026 18:58:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:02:28,142 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 19:02:28,142 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 19:02:28,143 INFO  * Restarting with stat
+2026-03-29 19:02:28,478 WARNING  * Debugger is active!
+2026-03-29 19:02:28,482 INFO  * Debugger PIN: 552-447-640
+2026-03-29 19:02:35,268 INFO 127.0.0.1 - - [29/Mar/2026 19:02:35] "[33mGET / HTTP/1.1[0m" 404 -
+2026-03-29 19:02:35,367 INFO 127.0.0.1 - - [29/Mar/2026 19:02:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-29 19:02:38,733 INFO 127.0.0.1 - - [29/Mar/2026 19:02:38] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:02:38,750 INFO 127.0.0.1 - - [29/Mar/2026 19:02:38] "[33mGET /static/trollling.png HTTP/1.1[0m" 404 -
+2026-03-29 19:02:38,800 INFO 127.0.0.1 - - [29/Mar/2026 19:02:38] "GET /static/style.css HTTP/1.1" 200 -
+2026-03-29 19:03:27,431 INFO 127.0.0.1 - - [29/Mar/2026 19:03:27] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:03:27,449 INFO 127.0.0.1 - - [29/Mar/2026 19:03:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:03:27,452 INFO 127.0.0.1 - - [29/Mar/2026 19:03:27] "[33mGET /static/trollling.png HTTP/1.1[0m" 404 -
+2026-03-29 19:03:28,025 INFO 127.0.0.1 - - [29/Mar/2026 19:03:28] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:03:28,037 INFO 127.0.0.1 - - [29/Mar/2026 19:03:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:03:28,038 INFO 127.0.0.1 - - [29/Mar/2026 19:03:28] "[33mGET /static/trollling.png HTTP/1.1[0m" 404 -
+2026-03-29 19:03:30,866 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 19:03:30,866 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 19:03:30,868 INFO  * Restarting with stat
+2026-03-29 19:03:31,198 WARNING  * Debugger is active!
+2026-03-29 19:03:31,201 INFO  * Debugger PIN: 552-447-640
+2026-03-29 19:03:31,510 INFO 127.0.0.1 - - [29/Mar/2026 19:03:31] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:03:31,526 INFO 127.0.0.1 - - [29/Mar/2026 19:03:31] "[33mGET /static/trollling.png HTTP/1.1[0m" 404 -
+2026-03-29 19:03:31,559 INFO 127.0.0.1 - - [29/Mar/2026 19:03:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:03:32,054 INFO 127.0.0.1 - - [29/Mar/2026 19:03:32] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:03:32,069 INFO 127.0.0.1 - - [29/Mar/2026 19:03:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:03:32,070 INFO 127.0.0.1 - - [29/Mar/2026 19:03:32] "[33mGET /static/trollling.png HTTP/1.1[0m" 404 -
+2026-03-29 19:03:32,188 INFO 127.0.0.1 - - [29/Mar/2026 19:03:32] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:03:32,203 INFO 127.0.0.1 - - [29/Mar/2026 19:03:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:03:32,204 INFO 127.0.0.1 - - [29/Mar/2026 19:03:32] "[33mGET /static/trollling.png HTTP/1.1[0m" 404 -
+2026-03-29 19:03:50,282 INFO 127.0.0.1 - - [29/Mar/2026 19:03:50] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:03:50,296 INFO 127.0.0.1 - - [29/Mar/2026 19:03:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:03:50,298 INFO 127.0.0.1 - - [29/Mar/2026 19:03:50] "[33mGET /static/trollling.png HTTP/1.1[0m" 404 -
+2026-03-29 19:03:53,192 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 19:03:53,192 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 19:03:53,193 INFO  * Restarting with stat
+2026-03-29 19:03:53,531 WARNING  * Debugger is active!
+2026-03-29 19:03:53,534 INFO  * Debugger PIN: 552-447-640
+2026-03-29 19:03:54,100 INFO 127.0.0.1 - - [29/Mar/2026 19:03:54] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:03:54,172 INFO 127.0.0.1 - - [29/Mar/2026 19:03:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:03:54,173 INFO 127.0.0.1 - - [29/Mar/2026 19:03:54] "GET /static/trolling.png HTTP/1.1" 200 -
+2026-03-29 19:05:35,454 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 19:05:35,454 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 19:05:35,455 INFO  * Restarting with stat
+2026-03-29 19:05:35,760 WARNING  * Debugger is active!
+2026-03-29 19:05:35,764 INFO  * Debugger PIN: 552-447-640
+2026-03-29 19:05:36,838 INFO 127.0.0.1 - - [29/Mar/2026 19:05:36] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:05:36,923 INFO 127.0.0.1 - - [29/Mar/2026 19:05:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:05:36,924 INFO 127.0.0.1 - - [29/Mar/2026 19:05:36] "[36mGET /static/trolling.png HTTP/1.1[0m" 304 -
+2026-03-29 19:05:39,177 INFO 127.0.0.1 - - [29/Mar/2026 19:05:39] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:05:39,189 INFO 127.0.0.1 - - [29/Mar/2026 19:05:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:05:39,192 INFO 127.0.0.1 - - [29/Mar/2026 19:05:39] "[36mGET /static/trolling.png HTTP/1.1[0m" 304 -
+2026-03-29 19:05:39,677 INFO 127.0.0.1 - - [29/Mar/2026 19:05:39] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:05:39,688 INFO 127.0.0.1 - - [29/Mar/2026 19:05:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:05:39,690 INFO 127.0.0.1 - - [29/Mar/2026 19:05:39] "[36mGET /static/trolling.png HTTP/1.1[0m" 304 -
+2026-03-29 19:05:40,073 INFO 127.0.0.1 - - [29/Mar/2026 19:05:40] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:05:40,085 INFO 127.0.0.1 - - [29/Mar/2026 19:05:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:05:40,086 INFO 127.0.0.1 - - [29/Mar/2026 19:05:40] "[36mGET /static/trolling.png HTTP/1.1[0m" 304 -
+2026-03-29 19:06:05,708 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 19:06:05,708 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 19:06:05,710 INFO  * Restarting with stat
+2026-03-29 19:06:06,043 WARNING  * Debugger is active!
+2026-03-29 19:06:06,046 INFO  * Debugger PIN: 552-447-640
+2026-03-29 19:06:06,827 INFO 127.0.0.1 - - [29/Mar/2026 19:06:06] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:06:06,842 INFO 127.0.0.1 - - [29/Mar/2026 19:06:06] "[33mGET /static/trollling.png HTTP/1.1[0m" 404 -
+2026-03-29 19:06:06,888 INFO 127.0.0.1 - - [29/Mar/2026 19:06:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:06:07,773 INFO 127.0.0.1 - - [29/Mar/2026 19:06:07] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:06:07,785 INFO 127.0.0.1 - - [29/Mar/2026 19:06:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:06:07,786 INFO 127.0.0.1 - - [29/Mar/2026 19:06:07] "[33mGET /static/trollling.png HTTP/1.1[0m" 404 -
+2026-03-29 19:06:34,637 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-29 19:06:34,637 INFO [33mPress CTRL+C to quit[0m
+2026-03-29 19:06:34,638 INFO  * Restarting with stat
+2026-03-29 19:06:34,985 WARNING  * Debugger is active!
+2026-03-29 19:06:34,987 INFO  * Debugger PIN: 552-447-640
+2026-03-29 19:06:35,023 INFO 127.0.0.1 - - [29/Mar/2026 19:06:35] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:06:35,089 INFO 127.0.0.1 - - [29/Mar/2026 19:06:35] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:06:35,105 INFO 127.0.0.1 - - [29/Mar/2026 19:06:35] "[36mGET /static/trolling.png HTTP/1.1[0m" 304 -
+2026-03-29 19:06:36,568 INFO 127.0.0.1 - - [29/Mar/2026 19:06:36] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:06:36,582 INFO 127.0.0.1 - - [29/Mar/2026 19:06:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:06:36,584 INFO 127.0.0.1 - - [29/Mar/2026 19:06:36] "[36mGET /static/trolling.png HTTP/1.1[0m" 304 -
+2026-03-29 19:07:20,887 INFO 127.0.0.1 - - [29/Mar/2026 19:07:20] "[33mGET / HTTP/1.1[0m" 404 -
+2026-03-29 19:07:28,764 INFO 127.0.0.1 - - [29/Mar/2026 19:07:28] "GET /secrets HTTP/1.1" 200 -
+2026-03-29 19:07:28,781 INFO 127.0.0.1 - - [29/Mar/2026 19:07:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2026-03-29 19:07:28,781 INFO 127.0.0.1 - - [29/Mar/2026 19:07:28] "[36mGET /static/trolling.png HTTP/1.1[0m" 304 -

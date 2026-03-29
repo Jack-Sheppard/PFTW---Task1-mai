@@ -1,7 +1,5 @@
 # FOR CODE INTERVIEW 
 # ALL SESSION [USERNAME] IS APART OF THE SECRET KEY AND SERVER SESSIONS 
-
-
 import sqlite3
 import os
 import logging
@@ -15,7 +13,7 @@ from flask_limiter.util import get_remote_address
 
 
 
-logging.basicConfig(
+logging.basicConfig( # Saves all logs to logfil. 
     filename='app.log',
     level=logging.INFO,
     format='%(asctime)s %(levelname)s %(message)s'
@@ -64,6 +62,22 @@ def uploaded_file(filename):
     return send_from_directory(app.config['UPLOAD_FOLDER'], filename) #puts uploaded folder into uploads folder 
 
 
+def password_checker(password):
+    if len(password) < 8:
+        return False, "Password must be at least 8 characters long."
+    
+    if password.lower() == password:
+        return False, "Password must contain at least one uppercase letter."
+
+    special_characters = "!@#$%^&*()_+\\<>?/"
+    if not any(char in special_characters for char in password):
+        return False, "Password must contain at least one special character."
+    
+    if "password" in password.lower():
+        return False, "Password cannot contain the word 'password'."
+
+    return True, ""
+
 
 @app.route('/profile', methods=['GET', 'POST']) 
 def profile():
@@ -101,6 +115,7 @@ def profile():
     <html>
     <head>
         <title>Profile - {{ username }}</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
         <h1>Welcome to your Profile, {{ username }}!</h1>
@@ -135,47 +150,51 @@ def profile():
 
 @app.route('/login', methods=['GET', 'POST'])
 @limiter.limit("5 per minute")
-@csrf.exempt  # csrf prevention
+@csrf.exempt
 def login():
     error = ''
 
     if request.method == 'POST':
-        username = request.form.get('Uname', '').strip() # pulls username and password from db
+        username = request.form.get('Uname', '').strip()
         password = request.form.get('password', '')
 
         if not username or not password:
-            error = 'Username and password are required.' # checks if password and uname is even present 
+            error = 'Username and password are required.'
         else:
-            if username == "admin" and password == "admin1":  #admin acc 
+            # Admin login check
+            if username == "admin" and password == "admin1":
                 session['user_id'] = 0
                 session['username'] = "admin"
                 session['role'] = 1
                 return redirect(url_for('dashboard'))
-            else:
-                db = get_db()
-                try:
-                    user = db.execute(
-                        'SELECT * FROM users WHERE username = ?', (username,)).fetchone() # SQL Injection Prevention 
 
-                    if user and check_password_hash(user['password'], password): # checks the hashed passwords if it allings with the db saved
-                        logging.info(f'Successful login: {username}')
-                        session['user_id'] = user['id']
-                        session['username'] = user['username']
-                        session['role'] = user['role']
-                        return redirect(url_for('dashboard'))
-                    else:
-                        logging.warning(f'Failed login attempt: {username}') #you knowwww what this is
-                        error = 'Invalid username or password.'
-                except sqlite3.Error as e:
-                    error = f'Database error: {e}'
-                finally:
-                    db.close()
+            # Normal user login
+            db = get_db()
+            try:
+                user = db.execute(
+                    'SELECT * FROM users WHERE username = ?', (username,)
+                ).fetchone()
 
+                if user and check_password_hash(user['password'], password):
+                    logging.info(f'Successful login: {username}')
+                    session['user_id'] = user['id']
+                    session['username'] = user['username']
+                    session['role'] = user['role']
+                    return redirect(url_for('dashboard'))
+                else:
+                    logging.warning(f'Failed login attempt: {username}')
+                    error = 'Invalid username or password.'
+
+            except sqlite3.Error as e:
+                error = f'Database error: {e}'
+            finally:
+                db.close()
     html = '''
     <!DOCTYPE html>
     <html>
     <head>
         <title>Login Page</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
         <h1>Login Using Your Credentials</h1>
@@ -206,6 +225,7 @@ def dashboard():
     <html>
     <head>
         <title>Dashboard - CIA Pigeon Drone Sales</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
         <h1>Welcome to Your Dashboard, {{ username }}!</h1>
@@ -233,6 +253,7 @@ def home():
     <html>
     <head>
         <title>Welcome to the black market of pigeon drone sales</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
         <h1>Welcome to the black market of pigeon drone sales</h1>
@@ -243,6 +264,7 @@ def home():
     '''
     return render_template_string(html)
 
+@app.route('/Register', methods=['GET', 'POST'])
 @app.route('/Register', methods=['GET', 'POST'])
 def Register():
     error = ''
@@ -255,33 +277,39 @@ def Register():
         if not username or not password:
             error = 'Username and password are required.'
         else:
-            db = get_db()
-            try:
-                existing = db.execute(
-                    'SELECT id FROM users WHERE username = ?', (username,)
-                ).fetchone()
+            valid, message = password_checker(password)
+            if not valid:
+                error = message
+            else:
+                db = get_db()    
+                try:
+                    existing = db.execute(
+                        'SELECT id FROM users WHERE username = ?', (username,)
+                    ).fetchone()
 
-                if existing:
-                    error = 'Username already taken.'
-                else:
-                    hashed_password = generate_password_hash(password)
-                    db.execute(
-                        'INSERT INTO users (username, password, role) VALUES (?, ?, ?)',
-                        (username, hashed_password, 0)
-                    )
-                    db.commit()
-                    logging.info(f'New user registered: {username}')
-                    success = 'Account created successfully!'
-            except sqlite3.Error as e:
-                error = f'Database error: {e}'
-            finally:
-                db.close()
+                    if existing:
+                        error = 'Username already taken.'
+                    else:
+                        hashed_password = generate_password_hash(password)
+                        db.execute(
+                            'INSERT INTO users (username, password, role) VALUES (?, ?, ?)',
+                            (username, hashed_password, 0)
+                        )
+                        db.commit()
+                        logging.info(f'New user registered: {username}')
+                        success = 'Account created successfully!'
+                except sqlite3.Error as e:
+                    error = f'Database error: {e}'
+                finally:
+                    db.close()
+
 
     html = '''
     <!DOCTYPE html>
     <html>
     <head>
         <title>The secret CIA Pigeon Drone Sales</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
         <h1>Register Below</h1>
@@ -310,6 +338,7 @@ def logout():
     <html>
     <head>
         <title>Logged Out</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
         <h1>You have been logged out.</h1>
@@ -326,6 +355,7 @@ def orders():
     <html>
     <head>
         <title>This feature will be added at a later date</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
         <h1>This feature will be added at a later date</h1>
@@ -342,6 +372,7 @@ def shop():
     <html>
     <head>
         <title>This feature will be added at a later date</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
         <h1>This feature will be added at a later date</h1>
@@ -351,5 +382,43 @@ def shop():
     '''
     return render_template_string(html)
 
+#The bellow is just a fun easter egg for the whoever finds the secret page. no marking points for this but its there for fun.
+@app.route('/secrets')
+def secrets():
+    html = '''
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>THIS WEBSITE HAS BEEN SIZED BY THE FEDERAL BUREAU OF INVESTIGATION</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <style>
+            html, body {
+                margin: 0;
+                padding: 0;
+                height: 100%;
+                width: 100%;
+                background-color: black;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            #secret-img {
+                max-width: 100%;
+                max-height: 100%;
+                object-fit: contain;
+                display: block;
+            }
+        </style>
+    </head>
+    <body>
+        <img id="secret-img" src="{{ url_for('static', filename='trolling.png') }}" alt="Secret Image">
+    </body>
+    </html>
+    '''
+    return render_template_string(html)
+#End of the easter egg
+
 if __name__ == '__main__':
     app.run(debug=True, reloader_type='stat', port=5000)
+
+print(app.static_folder) 
